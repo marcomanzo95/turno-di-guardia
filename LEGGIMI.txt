@@ -1,0 +1,24 @@
+TURNO DI GUARDIA, versione installabile
+© 2026 Marco Manzo
+
+METTERLO IN RETE CON GITHUB PAGES
+1. Su github.com premi + in alto a destra, poi New repository.
+2. Nome: turno-di-guardia. Scegli Public, poi Create repository.
+3. Nella pagina vuota premi "uploading an existing file".
+4. Apri la cartella estratta dallo zip, seleziona TUTTO quello che contiene (comprese le cartelle "caratteri" e "icone") e trascinalo nella pagina. index.html deve stare al primo livello, non dentro un'altra cartella.
+5. Premi Commit changes.
+6. Vai in Settings, poi Pages. In Branch scegli "main" e "/ (root)", poi Save.
+7. Dopo qualche minuto il gioco risponde a: https://TUO-NOME-UTENTE.github.io/turno-di-guardia/
+
+INSTALLARLO SUL TELEFONO
+iPhone e iPad: apri l'indirizzo in Safari, Condividi, "Aggiungi alla schermata Home".
+Android: apri l'indirizzo in Chrome e premi Installa, oppure menu con i tre puntini, "Aggiungi a schermata Home".
+Aprilo una volta con la rete e aspetta qualche secondo: poi funziona anche senza.
+
+AGGIORNARLO
+Carica i file nuovi al posto dei vecchi nello stesso repository, sw.js compreso. Alla successiva apertura compare il pulsante Aggiorna.
+
+DA SAPERE
+Il repository e la pagina sono pubblici: chi ha l'indirizzo può giocare e vedere il codice.
+I progressi restano sul singolo telefono.
+Aprire index.html con un doppio clic non basta: installazione e uso senza rete funzionano solo da un indirizzo https.
